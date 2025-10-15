@@ -235,6 +235,14 @@ static const char * const ipu_vcm_types[] = {
 	"wv517s",
 	"lc898122xa",
 	"lc898212axb",
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	"dw9800w",
 };
 
 /*
